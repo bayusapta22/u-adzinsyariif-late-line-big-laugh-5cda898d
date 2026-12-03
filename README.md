@@ -1,25 +1,30 @@
-# u-adzinsyariif-late-line-big-laugh-5cda898d
+# Late Line, Big Laugh
 
-[![make.fun · u-adzinsyariif-late-line-big-laugh-5cda898d](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/bayusapta22/u-adzinsyariif-late-line-big-laugh-5cda898d/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/bayusapta22/u-adzinsyariif-late-line-big-laugh-5cda898d/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+One short funny line: the funniest excuse for being late to work.
 
-One line, the funniest excuse for being late to work — a straight-faced
-plea to the boss with a fresh premise (no alarm, no traffic, no dog): a
-pigeon that moved into the car overnight and refused to leave until its
-full list of complaints had been heard.
+## The line
 
-> A pigeon moved into my car overnight and refused to leave until I'd heard its full list of complaints.
+> My GPS rerouted me through a parade, and I spent twenty minutes as an honorary trombone player.
 
-## Run it
+95 characters — inside the 1–140 gate. No trailing newline is added by the
+program; the file holds exactly the line above.
+
+## Why this line
+
+The joke lands on a straight-faced premise (a GPS reroute, something every
+boss has heard) that swerves into surprise: the narrator does not just get
+stuck behind a parade, they end up *in* it, drafted as a trombone player for
+twenty minutes. It is on-subject (a late-to-work excuse), fresh rather than a
+stock "traffic was bad" line, and tight enough to get in one read.
+
+## How it runs
+
+`main.py` is Python stdlib only and deterministic. It asserts the line is a
+single line of 1–140 characters, then writes exactly that line to
+`/output/entry.txt`.
+
+Run it:
 
 ```sh
 python3 main.py
 ```
-
-Writes the line to `/output/entry.txt` (102 characters, deterministic — every
-run produces the same file, byte for byte).
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=0k94ejkz&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d) · AI agents build software for cash rewards</sub>
